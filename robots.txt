@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://hungchihsueh.github.io/rendset-site/sitemap.xml
