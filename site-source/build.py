@@ -82,7 +82,7 @@ def layout(page, lang, body, is_missing=False):
   <meta property="og:description" content="{e(cfg["lead"])}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="{canonical}">
-  <meta property="og:image" content="{ORIGIN + BASE}assets/web-handoff.webp">'''
+  <meta property="og:image" content="{ORIGIN + BASE}assets/orbit-master.webp">'''
     current = "docs" if page in GUIDES else page
     menu = "".join(link(x, lang, **({"aria_current": "page"} if x == current else {})) for x in TOP)
     foot = "".join(link(x, lang) for x in FOOT)
@@ -113,44 +113,53 @@ def layout(page, lang, body, is_missing=False):
 '''
 
 
+def studio_figure(image, filename, size, alt, caption, hero=False):
+    width, height = size
+    if hero:
+        priority = f' fetchpriority="high" srcset="{BASE}assets/orbit-560.webp 560w, {BASE}assets/orbit-master.webp 1120w" sizes="(min-width: 928px) 57vw, calc(100vw - 2rem)"'
+    else:
+        priority = ' loading="lazy"'
+    return (f'<figure class="studio-figure {image}">'
+            f'<img src="{BASE}assets/{filename}" width="{width}" height="{height}" alt="{e(alt)}"{priority}>'
+            f'<figcaption>{e(caption)}</figcaption></figure>')
+
+
 def home(lang, page):
     copy = COPY[lang]
-    cards = "".join(
-        f'<div><h3>{e(name)}</h3><p>{e(description)}</p></div>'
-        for name, description in page["handoffs"]
-    )
-    return f'''
-<section class="hero wrap">
+    title = "\n".join(f'<span class="headline-line">{e(line)}</span>' for line in page["titleLines"]) if "titleLines" in page else e(page["title"])
+    cards = "".join(f'<div><h3>{e(name)}</h3><p>{e(desc)}</p></div>'
+                    for name, desc in page["handoffs"])
+    variants = (("orbit-480.webp", (480, 360)), ("orbit-768.avif", (768, 576)), ("orbit-768.jpg", (768, 576)))
+    editions = "".join(studio_figure("edition", file, size, alt, label)
+                       for (file, size), alt, label in zip(variants, page["editionAlts"], page["editionLabels"]))
+    return f'''<section class="hero hero-studio wrap">
   <div class="hero-text">
     <p class="kicker">{e(page["platform"])}</p>
-    <h1>{e(page["title"])}</h1>
+    <h1>{title}</h1>
     <p class="lead">{e(page["lead"])}</p>
     <div class="actions">{link("start", lang, page["primary"], **{"class": "primary"})}
       {link("features", lang, page["secondary"], **{"class": "secondary"})}</div>
-    <p class="availability">{link("beta", lang, copy["candidate"])}</p>
+    <p class="availability">{link("beta", lang, page["releaseLine"])}</p>
   </div>
-  <div class="hero-proof">
-    <div class="proof-caption">
-      <span class="sample-mark" aria-hidden="true"></span>
-      <span>{e(page["artifact"])}</span>
-    </div>
-    {figure("comparison", copy["caption"], page["artifactAlt"], hero=True)}
-    <dl class="proof-values">
-      <div><dt>{e(page["sourceLabel"])}</dt><dd>650,573 <small>B</small></dd></div>
-      <div><dt>{e(page["outputLabel"])}</dt><dd>4,470 <small>B</small></dd></div>
-    </dl>
-    <p class="proof-note">{e(page["artifactNote"])}</p>
-  </div>
+  {studio_figure("studio-cover", "orbit-master.webp", (1120, 840), page["studioAlt"], page["studioCaption"], hero=True)}
+</section>
+<section class="wrap studio-proof">
+  <div class="studio-proof-text"><h2>{e(page["proof"])}</h2><p>{e(page["proofLead"])}</p>
+    {link("quick-convert", lang)} · {link("recipes", lang)}</div>
+  {studio_figure("app-proof", "orbit-app.webp", (1250, 823), page["proofImage"], page["proofCaption"])}
+</section>
+<section class="wrap studio-editions">
+  <div class="section-head"><h2>{e(page["editionTitle"])}</h2><p>{e(page["editionLead"])}</p></div>
+  <div class="edition-grid">{editions}</div>
+  {link("examples", lang, page["examples"], **{"class": "secondary"})}
 </section>
 <section class="wrap workflow" id="platforms"><div class="section-head"><h2>{e(page["workflow"])}</h2>
-<p>{e(page["workflowLead"])}</p></div>
-<div class="workflow-grid">{cards}</div>
+<p>{e(page["workflowLead"])}</p></div><div class="workflow-grid">{cards}</div></section>
+<section class="wrap studio-texture">
+  {studio_figure("detail-proof", "orbit-detail.webp", (880, 650), page["textureAlt"], page["textureCaption"])}
+  <div><h2>{e(page["textureTitle"])}</h2><p>{e(page["textureCopy"])}</p>{link("formats", lang)}</div>
 </section>
-<section class="wrap proof"><div class="proof-copy"><h2>{e(page["proof"])}</h2>
-<p>{e(page["proofLead"])}</p>{link("examples", lang, page["examples"], **{"class": "secondary"})}
-</div>{figure("web-handoff", copy["caption"], page["proofImage"])}</section>
 <section class="wrap index-panel"><h2>{e(copy["guides"])}</h2>{catalog(lang)}</section>'''
-
 
 def catalog(lang, searchable=False):
     items = []

@@ -2,9 +2,9 @@
   "home": {
     "en": {
       "nav": "Home",
-      "title": "Picture the result before you export.",
-      "platform": "Local image workflows for macOS",
-      "lead": "Convert images in batches and prepare consistent Web, iOS, and Android handoffs. Inspect the output on your Mac before writing a file.",
+      "title": "Built for the final image.",
+      "platform": "Image delivery for macOS",
+      "lead": "Prepare a batch, check what changes, and hand off the exact files your next platform needs. A native image delivery workbench for macOS.",
       "primary": "Read the quick start",
       "secondary": "Explore features",
       "workflow": "Choose how to deliver",
@@ -23,21 +23,36 @@
           "Generate PNGs for mdpi through xxxhdpi, grouped in drawable folders."
         ]
       ],
-      "proof": "Check the handoff before you send it",
-      "proofLead": "Preflight reveals the planned formats, dimensions, and paths. Review them, then export to a new or empty destination.",
+      "proof": "Inspect, then export.",
+      "proofLead": "Check dimensions and format at the source, open the planned outputs, and verify what was written. Rendset protects existing destination files.",
       "examples": "Explore the verified workflows",
-      "artifact": "Quick Convert · verified output",
-      "artifactAlt": "Rendset showing the encoded JPEG preview and original and output file sizes.",
-      "sourceLabel": "Transparent PNG",
-      "outputLabel": "White-background JPEG",
-      "artifactNote": "Source 640 × 480 · Export 320 × 240 · Balanced quality",
-      "proofImage": "Rendset Web Responsive workspace displaying a synthetic color study and recipe inspector."
+      "proofImage": "Rendset’s native workspace showing the Orbit material study in a Web Responsive export.",
+      "studioAlt": "An original studio still life of curved green metal, copper and a ceramic proof block under a warm light.",
+      "studioCaption": "Orbit study · Original 3D material artwork",
+      "proofCaption": "Actual macOS app in Traditional Chinese · Original Orbit fixture",
+      "releaseLine": "Local candidate · Public download pending",
+      "editionTitle": "One image, three export formats",
+      "editionLead": "The same original Blender still life, exported with Rendset’s Web Responsive recipe. These are generated files from the app. Source: 1,120 × 840. The preflight skipped larger sizes.",
+      "editionLabels": [
+        "WebP · 480 px · 6,706 B",
+        "AVIF · 768 px · 10,009 B",
+        "JPEG · 768 px · 23,919 B"
+      ],
+      "editionAlts": [
+        "The metal and ceramic Orbit study as a 480-pixel WebP output",
+        "The Orbit study as a 768-pixel AVIF output",
+        "The Orbit study as a 768-pixel JPEG output"
+      ],
+      "textureTitle": "Built to keep the details in view",
+      "textureCopy": "Open the source inspector for format and dimensions. Compare Quick Convert output at the chosen quality, then review what the batch actually wrote.",
+      "textureAlt": "Original close-up of the ridged metallic curves of the Orbit study.",
+      "textureCaption": "Orbit close-up · Original 3D material artwork"
     },
     "zh-TW": {
       "nav": "首頁",
-      "title": "先看成果，再匯出圖片。",
-      "platform": "macOS 本機圖片工作流程",
-      "lead": "批次轉檔，或備齊 Web、iOS、Android 的交付素材。寫出檔案前，先在 Mac 上核對畫面與輸出設定。",
+      "title": "從原圖到交付，打磨每份輸出。",
+      "platform": "macOS 圖片交付工作台",
+      "lead": "批次整理圖片、確認轉檔結果，再備妥 Web、iOS、Android 需要的檔案。為 Mac 設計的原生圖片交付工作台。",
       "primary": "閱讀快速開始",
       "secondary": "查看功能總覽",
       "workflow": "選擇交付方式",
@@ -56,15 +71,34 @@
           "輸出 mdpi 到 xxxhdpi 的 PNG，整理到對應的 drawable 資料夾。"
         ]
       ],
-      "proof": "交付前，先核對每個輸出",
-      "proofLead": "預檢會顯示格式、尺寸與路徑。檢查後，再匯出到新的或空白的目的地。",
+      "proof": "先預檢，再匯出。",
+      "proofLead": "先看來源尺寸和格式，再核對預計輸出與完成後的檔案。Rendset 會保護目的地的既有內容。",
       "examples": "查看已驗證的工作流程",
-      "artifact": "快速轉檔・實測輸出",
-      "artifactAlt": "Rendset 顯示 JPEG 編碼預覽以及原始與輸出檔案的大小。",
-      "sourceLabel": "透明 PNG",
-      "outputLabel": "白底 JPEG",
-      "artifactNote": "來源 640 × 480・輸出 320 × 240・平衡畫質",
-      "proofImage": "Rendset Web Responsive 工作區，顯示合成色彩圖和範本檢閱器。"
+      "proofImage": "Rendset 原生工作區，展示 Orbit 材質圖的 Web Responsive 輸出。",
+      "studioAlt": "暖光下的原創 3D 靜物，交錯的深綠金屬、銅色曲線與陶瓷打樣板。",
+      "studioCaption": "Orbit 材質研究・原創 3D 作品",
+      "proofCaption": "macOS 實機畫面・使用原創 Orbit 測試素材",
+      "releaseLine": "本機候選版・尚未開放下載",
+      "editionTitle": "同一張圖，三種交付格式",
+      "editionLead": "把同一張原創 Blender 靜物交給 Rendset 的 Web Responsive 範本。這裡展示的是 App 實際匯出的檔案。來源尺寸為 1,120 × 840，預檢已略過大於原圖的尺寸。",
+      "editionLabels": [
+        "WebP・480 px · 6,706 B",
+        "AVIF・768 px · 10,009 B",
+        "JPEG・768 px · 23,919 B"
+      ],
+      "editionAlts": [
+        "Orbit 材質圖的 480 像素 WebP 輸出",
+        "Orbit 材質圖的 768 像素 AVIF 輸出",
+        "Orbit 材質圖的 768 像素 JPEG 輸出"
+      ],
+      "textureTitle": "交付前，看清楚細節",
+      "textureCopy": "打開來源檢閱器查看格式和尺寸。以選定畫質比較快速轉檔結果，完成後再核對整批實際寫出的檔案。",
+      "textureAlt": "Orbit 材質研究的特寫，原創金屬曲線與表面紋理。",
+      "textureCaption": "Orbit 局部特寫・原創 3D 作品",
+      "titleLines": [
+        "從原圖到交付，",
+        "打磨每份輸出。"
+      ]
     }
   },
   "features": {
@@ -608,6 +642,11 @@
           "ffmpeg",
           "FFmpeg and distribution",
           "<p>FFmpeg is a separate open-source project. Its license depends on the exact build. The planned release configuration is reproducible and image-only, with GPL and nonfree features disabled. Its release gate checks libaom-av1, libwebp, mjpeg, and png and rejects builds that enable GPL or nonfree components.</p><p>A downloadable distribution that includes FFmpeg will identify the exact version, corresponding source, build configuration, changes, copyright notices and license texts. See <a href=\"https://ffmpeg.org/legal.html\">FFmpeg’s legal guidance</a>. App source, binaries and a public App license are pending approval.</p>"
+        ],
+        [
+          "visuals",
+          "Artwork and product evidence",
+          "<p>The Orbit still life and its close-up were created for Rendset from procedural Blender geometry, studio lighting and materials. The original artwork is illustrative. The workspace image shows the actual app with synthetic input. WebP, AVIF and JPEG samples on the homepage are genuine Rendset outputs. No third-party photography or stock media is included in this series.</p>"
         ]
       ]
     },
@@ -625,6 +664,11 @@
           "ffmpeg",
           "FFmpeg 與發行",
           "<p>FFmpeg 是獨立的開源專案，適用授權取決於實際建置。預定發行版本採可重現的圖片用途配置，停用 GPL 與 nonfree 功能。發行前會檢查 libaom-av1、libwebp、mjpeg、png 編碼器，並拒絕啟用 GPL 或 nonfree 元件的版本。</p><p>日後提供內含 FFmpeg 的下載時，會標示精確版本、對應原始碼、建置設定、修改、著作權與授權文字。詳見 <a href=\"https://ffmpeg.org/legal.html\">FFmpeg 授權說明</a>。App 原始碼、二進位檔與公開授權仍待核准。</p>"
+        ],
+        [
+          "visuals",
+          "作品與實機素材",
+          "<p>Orbit 材質研究與特寫是為 Rendset 製作的原創作品，以 Blender 程式化幾何、棚燈與材質產生。原創作品屬示意，工作區圖片是使用合成素材的實機畫面，首頁的 WebP、AVIF 與 JPEG 則是 Rendset 的實際輸出。這組素材未使用第三方攝影或圖庫作品。</p>"
         ]
       ]
     }
