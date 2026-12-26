@@ -9,7 +9,7 @@ ORIGIN = "https://hungchihsueh.github.io"
 BASE = "/rendset-site/"
 DATA = json.loads((ROOT / "site-source/pages.json").read_text(encoding="utf-8"))
 IMAGES = {
-    "workbench": (1250, 906), "web-handoff": (1250, 823),
+    "workbench": (1250, 823), "comparison": (650, 582), "web-handoff": (1250, 823),
     "cancelled": (1250, 906), "collision": (1250, 906), "lossless": (1250, 906),
 }
 TOP = ("features", "docs", "beta")
@@ -23,6 +23,7 @@ COPY = {
         "label": "Search documentation", "placeholder": "Try “WebP” or “retry”",
         "noresults": "No guide matches this search.", "guides": "Find a guide",
         "missing": "This page is unavailable.", "back": "Back to Rendset",
+        "prev": "Previous guide", "next": "Next guide", "guide_nav": "Guide navigation",
     },
     "zh-TW": {
         "skip": "跳到主要內容", "nav": "主要導覽", "footer": "網站資訊",
@@ -31,6 +32,7 @@ COPY = {
         "label": "搜尋使用文件", "placeholder": "例如「WebP」或「重試」",
         "noresults": "沒有符合搜尋的文件。", "guides": "查找使用文件",
         "missing": "找不到這個頁面。", "back": "回到 Rendset 首頁",
+        "prev": "上一篇", "next": "下一篇", "guide_nav": "文件導覽",
     },
 }
 
@@ -127,7 +129,18 @@ def home(lang, page):
       {link("features", lang, page["secondary"], **{"class": "secondary"})}</div>
     <p class="availability">{link("beta", lang, copy["candidate"])}</p>
   </div>
-  {figure("web-handoff", copy["caption"], page["image"], hero=True)}
+  <div class="hero-proof">
+    <div class="proof-caption">
+      <span class="sample-mark" aria-hidden="true"></span>
+      <span>{e(page["artifact"])}</span>
+    </div>
+    {figure("comparison", copy["caption"], page["artifactAlt"], hero=True)}
+    <dl class="proof-values">
+      <div><dt>{e(page["sourceLabel"])}</dt><dd>650,573 <small>B</small></dd></div>
+      <div><dt>{e(page["outputLabel"])}</dt><dd>4,470 <small>B</small></dd></div>
+    </dl>
+    <p class="proof-note">{e(page["artifactNote"])}</p>
+  </div>
 </section>
 <section class="wrap workflow" id="platforms"><div class="section-head"><h2>{e(page["workflow"])}</h2>
 <p>{e(page["workflowLead"])}</p></div>
@@ -135,7 +148,7 @@ def home(lang, page):
 </section>
 <section class="wrap proof"><div class="proof-copy"><h2>{e(page["proof"])}</h2>
 <p>{e(page["proofLead"])}</p>{link("examples", lang, page["examples"], **{"class": "secondary"})}
-</div>{figure("workbench", copy["caption"], page["quickImage"])}</section>
+</div>{figure("web-handoff", copy["caption"], page["proofImage"])}</section>
 <section class="wrap index-panel"><h2>{e(copy["guides"])}</h2>{catalog(lang)}</section>'''
 
 
@@ -165,6 +178,16 @@ def article(page, lang, cfg):
 <p id="search-empty" role="status" hidden>{copy['noresults']}</p></div>
 {catalog(lang, searchable=True)}<script defer src="{BASE}assets/docs.js"></script></section>''' + content
     parent = link("docs", lang) if page in GUIDES else link("home", lang)
+    if page in GUIDES:
+        position = GUIDES.index(page)
+        adjacent = []
+        for step, direction in ((-1, "prev"), (1, "next")):
+            index = position + step
+            if 0 <= index < len(GUIDES):
+                destination = GUIDES[index]
+                adjacent.append(f'<div class="{direction}"><span>{copy[direction]}</span>'
+                                f'{link(destination, lang, rel=direction)}</div>')
+        content += f'<nav class="guide-nav" aria-label="{copy["guide_nav"]}">{"".join(adjacent)}</nav>'
     toc = f'<nav class="toc" aria-label="{copy["toc"]}"><p>{copy["toc"]}</p><ul>{headings}</ul></nav>' if len(sections) > 1 else ""
     return f'''<header class="page-intro wrap"><p class="crumb">{parent}</p><h1>{e(cfg['title'])}</h1>
 <p class="lead">{e(cfg['lead'])}</p></header>

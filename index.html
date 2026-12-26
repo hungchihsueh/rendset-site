@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Convert a batch or prepare consistent assets for web, iOS, and Android. Review sizes, transparency, and output paths before exporting.">
+  <meta name="description" content="Convert images in batches and prepare consistent Web, iOS, and Android handoffs. Inspect the output on your Mac before writing a file.">
   <meta name="color-scheme" content="light dark">
-  <title>Images ready for every handoff.</title>
+  <title>Picture the result before you export.</title>
   <link rel="canonical" href="https://hungchihsueh.github.io/rendset-site/">
   <link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/">
   <link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/">
   <link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/">
-  <meta property="og:title" content="Images ready for every handoff.">
-  <meta property="og:description" content="Convert a batch or prepare consistent assets for web, iOS, and Android. Review sizes, transparency, and output paths before exporting.">
+  <meta property="og:title" content="Picture the result before you export.">
+  <meta property="og:description" content="Convert images in batches and prepare consistent Web, iOS, and Android handoffs. Inspect the output on your Mac before writing a file.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hungchihsueh.github.io/rendset-site/">
   <meta property="og:image" content="https://hungchihsueh.github.io/rendset-site/assets/web-handoff.webp">
@@ -29,21 +29,32 @@
 <section class="hero wrap">
   <div class="hero-text">
     <p class="kicker">Local image workflows for macOS</p>
-    <h1>Images ready for every handoff.</h1>
-    <p class="lead">Convert a batch or prepare consistent assets for web, iOS, and Android. Review sizes, transparency, and output paths before exporting.</p>
+    <h1>Picture the result before you export.</h1>
+    <p class="lead">Convert images in batches and prepare consistent Web, iOS, and Android handoffs. Inspect the output on your Mac before writing a file.</p>
     <div class="actions"><a href="/rendset-site/docs/start/" class="primary">Read the quick start</a>
       <a href="/rendset-site/features/" class="secondary">Explore features</a></div>
     <p class="availability"><a href="/rendset-site/beta/">Local candidate · Public download pending</a></p>
   </div>
-  <figure class="capture hero-capture"><img src="/rendset-site/assets/web-handoff.webp" width="1250" height="823" alt="Rendset’s Web Responsive workspace showing a synthetic color study and the output inspector." fetchpriority="high"><figcaption>Actual Rendset for macOS with a synthetic source image. Shown in Traditional Chinese.</figcaption></figure>
+  <div class="hero-proof">
+    <div class="proof-caption">
+      <span class="sample-mark" aria-hidden="true"></span>
+      <span>Quick Convert · verified output</span>
+    </div>
+    <figure class="capture hero-capture"><img src="/rendset-site/assets/comparison.webp" width="650" height="582" alt="Rendset showing the encoded JPEG preview and original and output file sizes." fetchpriority="high"><figcaption>Actual Rendset for macOS with a synthetic source image. Shown in Traditional Chinese.</figcaption></figure>
+    <dl class="proof-values">
+      <div><dt>Transparent PNG</dt><dd>650,573 <small>B</small></dd></div>
+      <div><dt>White-background JPEG</dt><dd>4,470 <small>B</small></dd></div>
+    </dl>
+    <p class="proof-note">Source 640 × 480 · Export 320 × 240 · Balanced quality</p>
+  </div>
 </section>
-<section class="wrap workflow" id="platforms"><div class="section-head"><h2>Three handoffs, one review</h2>
-<p>Pick a built-in recipe to match the delivery target. Each uses the same preflight and local export.</p></div>
+<section class="wrap workflow" id="platforms"><div class="section-head"><h2>Choose how to deliver</h2>
+<p>Convert to one file format or use a recipe that prepares the outputs a platform expects.</p></div>
 <div class="workflow-grid"><div><h3>Web Responsive</h3><p>Prepare responsive widths with format rules for opaque and transparent images.</p></div><div><h3>iOS Asset Catalog</h3><p>Create a named imageset with 1x, 2x, and 3x renditions and Contents.json.</p></div><div><h3>Android Densities</h3><p>Generate PNGs for mdpi through xxxhdpi, grouped in drawable folders.</p></div></div>
 </section>
-<section class="wrap proof"><div class="proof-copy"><h2>Decide before you export</h2>
-<p>Check the selected source, compare a real encoded preview, and see the final byte count. Existing destination files are protected, even on a retry.</p><a href="/rendset-site/docs/examples/" class="secondary">See verified examples</a>
-</div><figure class="capture"><img src="/rendset-site/assets/workbench.webp" width="1250" height="906" alt="Quick Convert workspace with JPEG, original dimensions, quality options, and transparency controls." loading="lazy"><figcaption>Actual Rendset for macOS with a synthetic source image. Shown in Traditional Chinese.</figcaption></figure></section>
+<section class="wrap proof"><div class="proof-copy"><h2>Check the handoff before you send it</h2>
+<p>Preflight reveals the planned formats, dimensions, and paths. Review them, then export to a new or empty destination.</p><a href="/rendset-site/docs/examples/" class="secondary">Explore the verified workflows</a>
+</div><figure class="capture"><img src="/rendset-site/assets/web-handoff.webp" width="1250" height="823" alt="Rendset Web Responsive workspace displaying a synthetic color study and recipe inspector." loading="lazy"><figcaption>Actual Rendset for macOS with a synthetic source image. Shown in Traditional Chinese.</figcaption></figure></section>
 <section class="wrap index-panel"><h2>Find a guide</h2><ul class="catalog"><li><a href="/rendset-site/docs/start/">Quick start</a><p>Follow the verified workflow from selecting images to checking a finished output.</p></li><li><a href="/rendset-site/docs/quick-convert/">Quick Convert</a><p>Choose one output format, set constraints that match the file’s use, and inspect what the encoder actually produces.</p></li><li><a href="/rendset-site/docs/recipes/">Platform Recipes</a><p>See the generated widths, scale variants, directories, and naming rules before handing work to engineering.</p></li><li><a href="/rendset-site/docs/formats/">Formats and limits</a><p>Check which files you can import, when transparency survives, and what the local safety limits are.</p></li><li><a href="/rendset-site/docs/examples/">Verified examples</a><p>Examples use deliberately generated images, and show reported and independently checked output.</p></li><li><a href="/rendset-site/docs/troubleshooting/">FAQ and troubleshooting</a><p>Start with the preflight warning, then verify your format, source, and destination.</p></li></ul></section></main>
 <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/rendset-site/">Rendset</a>
 <nav aria-label="Site information"><a href="/rendset-site/privacy/">Privacy</a><a href="/rendset-site/security/">Safety</a><a href="/rendset-site/open-source/">Third-party notices</a><a href="/rendset-site/changelog/">Changes and roadmap</a><a href="/rendset-site/support/">Support</a></nav></div></footer>

@@ -2,14 +2,13 @@
   "home": {
     "en": {
       "nav": "Home",
-      "title": "Images ready for every handoff.",
+      "title": "Picture the result before you export.",
       "platform": "Local image workflows for macOS",
-      "lead": "Convert a batch or prepare consistent assets for web, iOS, and Android. Review sizes, transparency, and output paths before exporting.",
+      "lead": "Convert images in batches and prepare consistent Web, iOS, and Android handoffs. Inspect the output on your Mac before writing a file.",
       "primary": "Read the quick start",
       "secondary": "Explore features",
-      "image": "Rendset’s Web Responsive workspace showing a synthetic color study and the output inspector.",
-      "workflow": "Three handoffs, one review",
-      "workflowLead": "Pick a built-in recipe to match the delivery target. Each uses the same preflight and local export.",
+      "workflow": "Choose how to deliver",
+      "workflowLead": "Convert to one file format or use a recipe that prepares the outputs a platform expects.",
       "handoffs": [
         [
           "Web Responsive",
@@ -24,21 +23,25 @@
           "Generate PNGs for mdpi through xxxhdpi, grouped in drawable folders."
         ]
       ],
-      "proof": "Decide before you export",
-      "proofLead": "Check the selected source, compare a real encoded preview, and see the final byte count. Existing destination files are protected, even on a retry.",
-      "examples": "See verified examples",
-      "quickImage": "Quick Convert workspace with JPEG, original dimensions, quality options, and transparency controls."
+      "proof": "Check the handoff before you send it",
+      "proofLead": "Preflight reveals the planned formats, dimensions, and paths. Review them, then export to a new or empty destination.",
+      "examples": "Explore the verified workflows",
+      "artifact": "Quick Convert · verified output",
+      "artifactAlt": "Rendset showing the encoded JPEG preview and original and output file sizes.",
+      "sourceLabel": "Transparent PNG",
+      "outputLabel": "White-background JPEG",
+      "artifactNote": "Source 640 × 480 · Export 320 × 240 · Balanced quality",
+      "proofImage": "Rendset Web Responsive workspace displaying a synthetic color study and recipe inspector."
     },
     "zh-TW": {
       "nav": "首頁",
-      "title": "一份來源，備齊每個平台的圖片。",
+      "title": "先看成果，再匯出圖片。",
       "platform": "macOS 本機圖片工作流程",
-      "lead": "批次轉檔，或一次整理 Web、iOS、Android 所需素材。先看清楚尺寸、透明度和輸出路徑，再匯出。",
+      "lead": "批次轉檔，或備齊 Web、iOS、Android 的交付素材。寫出檔案前，先在 Mac 上核對畫面與輸出設定。",
       "primary": "閱讀快速開始",
       "secondary": "查看功能總覽",
-      "image": "Rendset 的 Web Responsive 工作區，顯示合成色彩圖及交付設定。",
-      "workflow": "三種交付，一次預檢",
-      "workflowLead": "依照交付對象選擇內建範本。每個範本都沿用相同的預檢與本機匯出流程。",
+      "workflow": "選擇交付方式",
+      "workflowLead": "可整批輸出同一格式，也可依平台範本一併產生需要的檔案。",
       "handoffs": [
         [
           "Web Responsive",
@@ -53,10 +56,15 @@
           "輸出 mdpi 到 xxxhdpi 的 PNG，整理到對應的 drawable 資料夾。"
         ]
       ],
-      "proof": "看過成果，再決定怎麼輸出",
-      "proofLead": "檢查來源、對照實際編碼畫面和檔案大小。即使重試，也會保護目的地的既有檔案。",
-      "examples": "查看實測範例",
-      "quickImage": "快速轉檔工作區，顯示 JPEG、原始尺寸、畫質及透明度選項。"
+      "proof": "交付前，先核對每個輸出",
+      "proofLead": "預檢會顯示格式、尺寸與路徑。檢查後，再匯出到新的或空白的目的地。",
+      "examples": "查看已驗證的工作流程",
+      "artifact": "快速轉檔・實測輸出",
+      "artifactAlt": "Rendset 顯示 JPEG 編碼預覽以及原始與輸出檔案的大小。",
+      "sourceLabel": "透明 PNG",
+      "outputLabel": "白底 JPEG",
+      "artifactNote": "來源 640 × 480・輸出 320 × 240・平衡畫質",
+      "proofImage": "Rendset Web Responsive 工作區，顯示合成色彩圖和範本檢閱器。"
     }
   },
   "features": {
@@ -185,7 +193,7 @@
         [
           "steps",
           "Convert a batch",
-          "<ol><li>In the sidebar choose <strong>Quick Convert</strong>.</li><li>Press <kbd>⌘O</kbd> or choose Add Assets. Select supported static images or a folder.</li><li>Choose the output format. Try PNG for transparency, or JPEG for an opaque photo. Leave resize at Original size for this first run.</li><li>Choose a source and use <strong>Compare quality</strong> or <kbd>⌘⇧C</kbd>. Read the size and any warning in the comparison.</li><li>Review Output. Press <kbd>⌘⇧E</kbd> and choose a new or empty destination folder.</li><li>When the batch completes, use Reveal in Finder and open an output to verify size and appearance.</li></ol>"
+          "<ol><li>In the sidebar choose <strong>Quick Convert</strong>.</li><li>Press <kbd>⌘O</kbd> or choose Add Assets. Select supported static images or a folder.</li><li>Choose the output format. Try PNG for transparency, or JPEG for an opaque photo. Leave resize at Original size for this first run.</li><li>Choose a source and use <strong>Compare quality</strong> or <kbd>⌘⇧C</kbd>. Read the size and any warning in the comparison.</li><li>Use the output count below the queue to open the planned outputs. Press <kbd>⌘⇧E</kbd> and choose a new or empty destination folder.</li><li>When the batch completes, use Reveal in Finder and open an output to verify size and appearance.</li></ol>"
         ],
         [
           "handoff",
@@ -207,7 +215,7 @@
         [
           "steps",
           "批次轉檔",
-          "<ol><li>在側欄選擇<strong>快速轉檔</strong>。</li><li>按 <kbd>⌘O</kbd> 或加入素材，選取支援的靜態圖片或資料夾。</li><li>選輸出格式。透明圖可先用 PNG，不透明照片可先試 JPEG。第一次保留原始尺寸。</li><li>選取來源，點<strong>比較畫質</strong>或按 <kbd>⌘⇧C</kbd>，查看大小與警告。</li><li>切到「輸出」檢查。按 <kbd>⌘⇧E</kbd>，選新的或空白的目的地。</li><li>完成後按「在 Finder 中顯示」，開啟一份輸出檢查尺寸與外觀。</li></ol>"
+          "<ol><li>在側欄選擇<strong>快速轉檔</strong>。</li><li>按 <kbd>⌘O</kbd> 或加入素材，選取支援的靜態圖片或資料夾。</li><li>選輸出格式。透明圖可先用 PNG，不透明照片可先試 JPEG。第一次保留原始尺寸。</li><li>選取來源，點<strong>比較畫質</strong>或按 <kbd>⌘⇧C</kbd>，查看大小與警告。</li><li>點來源清單下方的輸出數量，直接查看預計輸出。按 <kbd>⌘⇧E</kbd>，選新的或空白的目的地。</li><li>完成後按「在 Finder 中顯示」，開啟一份輸出檢查尺寸與外觀。</li></ol>"
         ],
         [
           "handoff",
@@ -226,7 +234,7 @@
         [
           "resize",
           "Resize and aspect ratio",
-          "<p>Original size is the default. Choose Width, Fit within dimensions, Percentage, or Longest edge to resize while preserving aspect ratio. A 50% scale takes 640 × 480 down to 320 × 240. Enlargement is off by default. Enable it only when the delivery calls for larger pixel dimensions; it does not recover detail.</p>"
+          "<p>Original size is the default. Choose Width, Fit within dimensions, Percentage, or Longest edge to resize while preserving aspect ratio. A 50% scale takes 640 × 480 down to 320 × 240. Enlargement is off by default. Enable it only when the delivery calls for larger pixel dimensions; it does not recover detail.</p>[[image:workbench|Rendset showing a 50% resize and white fill for JPEG|Quick Convert in the actual app using a synthetic source.]]"
         ],
         [
           "quality",
@@ -241,7 +249,7 @@
         [
           "compare",
           "Compare and verify",
-          "<p>Use Compare quality for the selected source. Compare encoded and source pixels visually, then read original and output bytes and the amount saved. When size is strict, reduce dimensions or choose a different format and compare again. [[examples]]</p>"
+          "<p>Use Compare quality for the selected source. Start side by side or open either version on its own to inspect a larger preview. Original and output byte counts stay visible in all three views. If size is strict, change dimensions or format, then compare again. [[examples]]</p>"
         ]
       ]
     },
@@ -253,7 +261,7 @@
         [
           "resize",
           "尺寸與長寬比",
-          "<p>預設保留原尺寸。也可按指定寬度、限制寬高、百分比或最長邊調整，長寬比會保留。640 × 480 設為 50% 後是 320 × 240。預設防止放大，需要較大像素尺寸時才主動允許，放大不會還原細節。</p>"
+          "<p>預設保留原尺寸。也可按指定寬度、限制寬高、百分比或最長邊調整，長寬比會保留。640 × 480 設為 50% 後是 320 × 240。預設防止放大，需要較大像素尺寸時才主動允許，放大不會還原細節。</p>[[image:workbench|Rendset 快速轉檔顯示 50% 縮放及 JPEG 白底|使用合成來源的快速轉檔實機畫面。]]"
         ],
         [
           "quality",
@@ -268,7 +276,7 @@
         [
           "compare",
           "比較與核對",
-          "<p>選一張來源，按「比較畫質」。先看編碼前後畫面，再讀原始大小、輸出大小與節省量。若大小有硬性限制，改小尺寸或換格式後再比較。[[examples]]</p>"
+          "<p>選一張來源，按「比較畫質」。可先並排，再切到轉檔前或轉檔後放大查看。三種檢視都會顯示原始大小、輸出大小與差異。若大小有硬性限制，改尺寸或格式後再比較。[[examples]]</p>"
         ]
       ]
     }

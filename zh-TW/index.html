@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="批次轉檔，或一次整理 Web、iOS、Android 所需素材。先看清楚尺寸、透明度和輸出路徑，再匯出。">
+  <meta name="description" content="批次轉檔，或備齊 Web、iOS、Android 的交付素材。寫出檔案前，先在 Mac 上核對畫面與輸出設定。">
   <meta name="color-scheme" content="light dark">
-  <title>一份來源，備齊每個平台的圖片。</title>
+  <title>先看成果，再匯出圖片。</title>
   <link rel="canonical" href="https://hungchihsueh.github.io/rendset-site/zh-TW/">
   <link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/">
   <link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/">
   <link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/">
-  <meta property="og:title" content="一份來源，備齊每個平台的圖片。">
-  <meta property="og:description" content="批次轉檔，或一次整理 Web、iOS、Android 所需素材。先看清楚尺寸、透明度和輸出路徑，再匯出。">
+  <meta property="og:title" content="先看成果，再匯出圖片。">
+  <meta property="og:description" content="批次轉檔，或備齊 Web、iOS、Android 的交付素材。寫出檔案前，先在 Mac 上核對畫面與輸出設定。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hungchihsueh.github.io/rendset-site/zh-TW/">
   <meta property="og:image" content="https://hungchihsueh.github.io/rendset-site/assets/web-handoff.webp">
@@ -29,21 +29,32 @@
 <section class="hero wrap">
   <div class="hero-text">
     <p class="kicker">macOS 本機圖片工作流程</p>
-    <h1>一份來源，備齊每個平台的圖片。</h1>
-    <p class="lead">批次轉檔，或一次整理 Web、iOS、Android 所需素材。先看清楚尺寸、透明度和輸出路徑，再匯出。</p>
+    <h1>先看成果，再匯出圖片。</h1>
+    <p class="lead">批次轉檔，或備齊 Web、iOS、Android 的交付素材。寫出檔案前，先在 Mac 上核對畫面與輸出設定。</p>
     <div class="actions"><a href="/rendset-site/zh-TW/docs/start/" class="primary">閱讀快速開始</a>
       <a href="/rendset-site/zh-TW/features/" class="secondary">查看功能總覽</a></div>
     <p class="availability"><a href="/rendset-site/zh-TW/beta/">本機候選版・尚未開放下載</a></p>
   </div>
-  <figure class="capture hero-capture"><img src="/rendset-site/assets/web-handoff.webp" width="1250" height="823" alt="Rendset 的 Web Responsive 工作區，顯示合成色彩圖及交付設定。" fetchpriority="high"><figcaption>Rendset macOS 實機畫面，使用合成圖片。</figcaption></figure>
+  <div class="hero-proof">
+    <div class="proof-caption">
+      <span class="sample-mark" aria-hidden="true"></span>
+      <span>快速轉檔・實測輸出</span>
+    </div>
+    <figure class="capture hero-capture"><img src="/rendset-site/assets/comparison.webp" width="650" height="582" alt="Rendset 顯示 JPEG 編碼預覽以及原始與輸出檔案的大小。" fetchpriority="high"><figcaption>Rendset macOS 實機畫面，使用合成圖片。</figcaption></figure>
+    <dl class="proof-values">
+      <div><dt>透明 PNG</dt><dd>650,573 <small>B</small></dd></div>
+      <div><dt>白底 JPEG</dt><dd>4,470 <small>B</small></dd></div>
+    </dl>
+    <p class="proof-note">來源 640 × 480・輸出 320 × 240・平衡畫質</p>
+  </div>
 </section>
-<section class="wrap workflow" id="platforms"><div class="section-head"><h2>三種交付，一次預檢</h2>
-<p>依照交付對象選擇內建範本。每個範本都沿用相同的預檢與本機匯出流程。</p></div>
+<section class="wrap workflow" id="platforms"><div class="section-head"><h2>選擇交付方式</h2>
+<p>可整批輸出同一格式，也可依平台範本一併產生需要的檔案。</p></div>
 <div class="workflow-grid"><div><h3>Web Responsive</h3><p>依響應式版面輸出多種寬度，透明與不透明素材分別套用適合的格式。</p></div><div><h3>iOS Asset Catalog</h3><p>輸出命名好的 imageset、1x／2x／3x 圖片與 Contents.json。</p></div><div><h3>Android Densities</h3><p>輸出 mdpi 到 xxxhdpi 的 PNG，整理到對應的 drawable 資料夾。</p></div></div>
 </section>
-<section class="wrap proof"><div class="proof-copy"><h2>看過成果，再決定怎麼輸出</h2>
-<p>檢查來源、對照實際編碼畫面和檔案大小。即使重試，也會保護目的地的既有檔案。</p><a href="/rendset-site/zh-TW/docs/examples/" class="secondary">查看實測範例</a>
-</div><figure class="capture"><img src="/rendset-site/assets/workbench.webp" width="1250" height="906" alt="快速轉檔工作區，顯示 JPEG、原始尺寸、畫質及透明度選項。" loading="lazy"><figcaption>Rendset macOS 實機畫面，使用合成圖片。</figcaption></figure></section>
+<section class="wrap proof"><div class="proof-copy"><h2>交付前，先核對每個輸出</h2>
+<p>預檢會顯示格式、尺寸與路徑。檢查後，再匯出到新的或空白的目的地。</p><a href="/rendset-site/zh-TW/docs/examples/" class="secondary">查看已驗證的工作流程</a>
+</div><figure class="capture"><img src="/rendset-site/assets/web-handoff.webp" width="1250" height="823" alt="Rendset Web Responsive 工作區，顯示合成色彩圖和範本檢閱器。" loading="lazy"><figcaption>Rendset macOS 實機畫面，使用合成圖片。</figcaption></figure></section>
 <section class="wrap index-panel"><h2>查找使用文件</h2><ul class="catalog"><li><a href="/rendset-site/zh-TW/docs/start/">快速開始</a><p>從選擇圖片到重新檢查匯出成果，依照已實測的操作走一遍。</p></li><li><a href="/rendset-site/zh-TW/docs/quick-convert/">快速轉檔</a><p>為整批選擇一種格式，依使用情境調整條件，再看編碼後的實際結果。</p></li><li><a href="/rendset-site/zh-TW/docs/recipes/">平台交付範本</a><p>交付工程端前，先確認輸出寬度、倍率、資料夾與檔名。</p></li><li><a href="/rendset-site/zh-TW/docs/formats/">格式與限制</a><p>了解可加入的檔案、保留透明度的條件，以及本機安全限制。</p></li><li><a href="/rendset-site/zh-TW/docs/examples/">實測範例</a><p>以人工合成素材示範，並用匯出後的檔案核對畫面與實際值。</p></li><li><a href="/rendset-site/zh-TW/docs/troubleshooting/">常見問題與故障排除</a><p>先讀預檢警告，再逐項檢查格式、來源與目的地。</p></li></ul></section></main>
 <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/rendset-site/zh-TW/">Rendset</a>
 <nav aria-label="網站資訊"><a href="/rendset-site/zh-TW/privacy/">隱私</a><a href="/rendset-site/zh-TW/security/">安全</a><a href="/rendset-site/zh-TW/open-source/">第三方聲明</a><a href="/rendset-site/zh-TW/changelog/">版本與規劃</a><a href="/rendset-site/zh-TW/support/">支援</a></nav></div></footer>
