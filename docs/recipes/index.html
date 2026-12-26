@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="See the generated widths, scale variants, directories, and naming rules before handing work to engineering.">
+  <meta name="color-scheme" content="light dark">
+  <title>Recipes for Web, iOS and Android | Rendset</title>
+  <link rel="canonical" href="https://hungchihsueh.github.io/rendset-site/docs/recipes/">
+  <link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/docs/recipes/">
+  <link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/docs/recipes/">
+  <link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/docs/recipes/">
+  <meta property="og:title" content="Recipes for Web, iOS and Android | Rendset">
+  <meta property="og:description" content="See the generated widths, scale variants, directories, and naming rules before handing work to engineering.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hungchihsueh.github.io/rendset-site/docs/recipes/">
+  <meta property="og:image" content="https://hungchihsueh.github.io/rendset-site/assets/web-handoff.webp">
+  <link rel="icon" type="image/svg+xml" href="/rendset-site/icon.svg">
+  <link rel="stylesheet" href="/rendset-site/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap mast-inner">
+  <a class="brand" href="/rendset-site/"><span class="brand-mark" aria-hidden="true"></span>Rendset</a>
+  <nav aria-label="Main navigation"><a href="/rendset-site/features/">Features</a><a href="/rendset-site/docs/" aria-current="page">Docs</a><a href="/rendset-site/beta/">Release status</a></nav>
+  <div class="switch"><a href="/rendset-site/zh-TW/docs/recipes/" lang="zh-TW" hreflang="zh-TW">繁體中文</a></div>
+</div></header>
+<main id="main" tabindex="-1"><header class="page-intro wrap"><p class="crumb"><a href="/rendset-site/docs/">Docs</a></p><h1>Recipes for Web, iOS and Android</h1>
+<p class="lead">See the generated widths, scale variants, directories, and naming rules before handing work to engineering.</p></header>
+<div class="wrap article-layout with-toc"><nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#web">Web Responsive</a></li><li><a href="#ios">iOS Asset Catalog</a></li><li><a href="#android">Android Densities</a></li><li><a href="#custom">Customize and exchange a Recipe</a></li></ul></nav><div class="article"><section id="web"><h2>Web Responsive</h2><p>Generates 480, 768, 1280, and 1920 px widths when the source fits. Larger widths are skipped and called out in preflight. Opaque images use AVIF, WebP, and JPEG. Transparent images use WebP and PNG. Review relative paths in Output before export.</p></section><section id="ios"><h2>iOS Asset Catalog</h2><p>Treats the source as 3x. For a 2160 px wide fixture, Output lists 720, 1440, and 2160 px PNGs at 1x, 2x, and 3x inside an imageset, plus Contents.json.</p></section><section id="android"><h2>Android Densities</h2><p>Treats the source as xxxhdpi. A 2160 px wide source produces 540, 810, 1080, 1620, and 2160 px PNGs in the mdpi, hdpi, xhdpi, xxhdpi, and xxxhdpi drawable folders.</p></section><section id="custom"><h2>Customize and exchange a Recipe</h2><p>Use Customize on a built-in recipe to create an editable copy. Inspect the generated paths after changing formats or targets. Import Recipe accepts JSON v1. Here is a minimal web example.</p><pre><code>{
+  "schemaVersion": 1,
+  "name": "Web Asset",
+  "platform": "web",
+  "sourceScale": 1,
+  "targets": [{"kind": "width", "value": 1280}],
+  "formats": [{"type": "webp", "when": "always"}],
+  "quality": "balanced",
+  "path": "web/{name}-{width}w.{ext}",
+  "policies": {"upscale": "deny", "color": "sRGB", "metadata": "strip"}
+}</code></pre><p>Supported target kinds are width, scale, and density where appropriate. Format conditions are always, opaque, and transparent. Absolute paths, parent-directory traversal, collisions, and newer schemas are rejected.</p></section></div></div></main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/rendset-site/">Rendset</a>
+<nav aria-label="Site information"><a href="/rendset-site/privacy/">Privacy</a><a href="/rendset-site/security/">Safety</a><a href="/rendset-site/open-source/">Third-party notices</a><a href="/rendset-site/changelog/">Changes and roadmap</a><a href="/rendset-site/support/">Support</a></nav></div></footer>
+</body>
+</html>

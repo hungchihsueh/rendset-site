@@ -1,51 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url>
-<loc>https://hungchihsueh.github.io/rendset-site/</loc>
-<lastmod>2026-08-13T00:00:00.000Z</lastmod>
-<changefreq>weekly</changefreq>
-<priority>1</priority>
-</url>
-<url>
-<loc>https://hungchihsueh.github.io/rendset-site/zh-TW/</loc>
-<lastmod>2026-08-13T00:00:00.000Z</lastmod>
-<changefreq>weekly</changefreq>
-<priority>1</priority>
-</url>
-<url>
-<loc>https://hungchihsueh.github.io/rendset-site/beta/</loc>
-<lastmod>2026-08-13T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://hungchihsueh.github.io/rendset-site/zh-TW/beta/</loc>
-<lastmod>2026-08-13T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://hungchihsueh.github.io/rendset-site/docs/</loc>
-<lastmod>2026-08-13T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://hungchihsueh.github.io/rendset-site/zh-TW/docs/</loc>
-<lastmod>2026-08-13T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://hungchihsueh.github.io/rendset-site/privacy/</loc>
-<lastmod>2026-08-13T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://hungchihsueh.github.io/rendset-site/open-source/</loc>
-<lastmod>2026-08-13T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://hungchihsueh.github.io/rendset-site/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/zh-TW/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/features/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/features/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/features/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/features/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/zh-TW/features/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/features/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/features/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/features/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/docs/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/docs/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/docs/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/docs/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/zh-TW/docs/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/docs/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/docs/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/docs/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/docs/start/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/docs/start/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/docs/start/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/docs/start/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/zh-TW/docs/start/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/docs/start/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/docs/start/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/docs/start/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/docs/quick-convert/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/docs/quick-convert/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/docs/quick-convert/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/docs/quick-convert/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/zh-TW/docs/quick-convert/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/docs/quick-convert/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/docs/quick-convert/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/docs/quick-convert/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/docs/recipes/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/docs/recipes/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/docs/recipes/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/docs/recipes/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/zh-TW/docs/recipes/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/docs/recipes/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/docs/recipes/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/docs/recipes/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/docs/formats/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/docs/formats/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/docs/formats/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/docs/formats/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/zh-TW/docs/formats/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/docs/formats/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/docs/formats/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/docs/formats/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/docs/examples/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/docs/examples/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/docs/examples/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/docs/examples/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/zh-TW/docs/examples/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/docs/examples/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/docs/examples/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/docs/examples/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/docs/troubleshooting/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/docs/troubleshooting/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/docs/troubleshooting/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/docs/troubleshooting/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/zh-TW/docs/troubleshooting/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/docs/troubleshooting/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/docs/troubleshooting/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/docs/troubleshooting/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/beta/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/beta/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/beta/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/beta/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/zh-TW/beta/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/beta/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/beta/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/beta/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/privacy/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/privacy/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/privacy/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/privacy/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/zh-TW/privacy/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/privacy/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/privacy/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/privacy/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/security/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/security/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/security/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/security/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/zh-TW/security/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/security/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/security/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/security/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/open-source/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/open-source/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/open-source/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/open-source/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/zh-TW/open-source/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/open-source/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/open-source/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/open-source/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/changelog/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/changelog/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/changelog/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/changelog/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/zh-TW/changelog/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/changelog/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/changelog/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/changelog/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/support/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/support/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/support/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/support/"/></url>
+<url><loc>https://hungchihsueh.github.io/rendset-site/zh-TW/support/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/support/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/support/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/support/"/></url>
 </urlset>

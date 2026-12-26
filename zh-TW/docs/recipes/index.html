@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="交付工程端前，先確認輸出寬度、倍率、資料夾與檔名。">
+  <meta name="color-scheme" content="light dark">
+  <title>Web、iOS 與 Android 交付範本 | Rendset</title>
+  <link rel="canonical" href="https://hungchihsueh.github.io/rendset-site/zh-TW/docs/recipes/">
+  <link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/docs/recipes/">
+  <link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/docs/recipes/">
+  <link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/docs/recipes/">
+  <meta property="og:title" content="Web、iOS 與 Android 交付範本 | Rendset">
+  <meta property="og:description" content="交付工程端前，先確認輸出寬度、倍率、資料夾與檔名。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hungchihsueh.github.io/rendset-site/zh-TW/docs/recipes/">
+  <meta property="og:image" content="https://hungchihsueh.github.io/rendset-site/assets/web-handoff.webp">
+  <link rel="icon" type="image/svg+xml" href="/rendset-site/icon.svg">
+  <link rel="stylesheet" href="/rendset-site/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="mast"><div class="wrap mast-inner">
+  <a class="brand" href="/rendset-site/zh-TW/"><span class="brand-mark" aria-hidden="true"></span>Rendset</a>
+  <nav aria-label="主要導覽"><a href="/rendset-site/zh-TW/features/">功能</a><a href="/rendset-site/zh-TW/docs/" aria-current="page">使用文件</a><a href="/rendset-site/zh-TW/beta/">發布狀態</a></nav>
+  <div class="switch"><a href="/rendset-site/docs/recipes/" lang="en" hreflang="en">English</a></div>
+</div></header>
+<main id="main" tabindex="-1"><header class="page-intro wrap"><p class="crumb"><a href="/rendset-site/zh-TW/docs/">使用文件</a></p><h1>Web、iOS 與 Android 交付範本</h1>
+<p class="lead">交付工程端前，先確認輸出寬度、倍率、資料夾與檔名。</p></header>
+<div class="wrap article-layout with-toc"><nav class="toc" aria-label="本頁目錄"><p>本頁目錄</p><ul><li><a href="#web">Web Responsive</a></li><li><a href="#ios">iOS Asset Catalog</a></li><li><a href="#android">Android Densities</a></li><li><a href="#custom">自訂與交換範本</a></li></ul></nav><div class="article"><section id="web"><h2>Web Responsive</h2><p>來源夠大時，輸出 480、768、1280、1920 像素寬。超過原圖的尺寸會略過並顯示警告。不透明來源輸出 AVIF、WebP、JPEG，透明來源輸出 WebP、PNG。匯出前可在「輸出」看每個相對路徑。</p></section><section id="ios"><h2>iOS Asset Catalog</h2><p>預設將來源視為 3x。2160 像素寬的實測素材會列出 720、1440、2160 像素的 1x／2x／3x PNG，整理到 imageset，並附 Contents.json。</p></section><section id="android"><h2>Android Densities</h2><p>預設將來源視為 xxxhdpi。2160 像素寬的來源會產生 540、810、1080、1620、2160 像素的 PNG，分別放到 mdpi、hdpi、xhdpi、xxhdpi、xxxhdpi 的 drawable 資料夾。</p></section><section id="custom"><h2>自訂與交換範本</h2><p>在內建範本按「自訂」建立可編輯副本。改格式或目標後，重新核對輸出路徑。「匯入範本」支援 JSON v1。以下是最小 Web 範例。</p><pre><code>{
+  "schemaVersion": 1,
+  "name": "Web Asset",
+  "platform": "web",
+  "sourceScale": 1,
+  "targets": [{"kind": "width", "value": 1280}],
+  "formats": [{"type": "webp", "when": "always"}],
+  "quality": "balanced",
+  "path": "web/{name}-{width}w.{ext}",
+  "policies": {"upscale": "deny", "color": "sRGB", "metadata": "strip"}
+}</code></pre><p>依平台可使用 width、scale、density 作為目標種類。格式條件為 always、opaque、transparent。絕對路徑、跨出目錄、同名衝突和新版 schema 會被拒絕。</p></section></div></div></main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/rendset-site/zh-TW/">Rendset</a>
+<nav aria-label="網站資訊"><a href="/rendset-site/zh-TW/privacy/">隱私</a><a href="/rendset-site/zh-TW/security/">安全</a><a href="/rendset-site/zh-TW/open-source/">第三方聲明</a><a href="/rendset-site/zh-TW/changelog/">版本與規劃</a><a href="/rendset-site/zh-TW/support/">支援</a></nav></div></footer>
+</body>
+</html>

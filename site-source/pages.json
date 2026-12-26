@@ -1,0 +1,706 @@
+{
+  "home": {
+    "en": {
+      "nav": "Home",
+      "title": "Images ready for every handoff.",
+      "platform": "Local image workflows for macOS",
+      "lead": "Convert a batch or prepare consistent assets for web, iOS, and Android. Review sizes, transparency, and output paths before exporting.",
+      "primary": "Read the quick start",
+      "secondary": "Explore features",
+      "image": "Rendset’s Web Responsive workspace showing a synthetic color study and the output inspector.",
+      "workflow": "Three handoffs, one review",
+      "workflowLead": "Pick a built-in recipe to match the delivery target. Each uses the same preflight and local export.",
+      "handoffs": [
+        [
+          "Web Responsive",
+          "Prepare responsive widths with format rules for opaque and transparent images."
+        ],
+        [
+          "iOS Asset Catalog",
+          "Create a named imageset with 1x, 2x, and 3x renditions and Contents.json."
+        ],
+        [
+          "Android Densities",
+          "Generate PNGs for mdpi through xxxhdpi, grouped in drawable folders."
+        ]
+      ],
+      "proof": "Decide before you export",
+      "proofLead": "Check the selected source, compare a real encoded preview, and see the final byte count. Existing destination files are protected, even on a retry.",
+      "examples": "See verified examples",
+      "quickImage": "Quick Convert workspace with JPEG, original dimensions, quality options, and transparency controls."
+    },
+    "zh-TW": {
+      "nav": "首頁",
+      "title": "一份來源，備齊每個平台的圖片。",
+      "platform": "macOS 本機圖片工作流程",
+      "lead": "批次轉檔，或一次整理 Web、iOS、Android 所需素材。先看清楚尺寸、透明度和輸出路徑，再匯出。",
+      "primary": "閱讀快速開始",
+      "secondary": "查看功能總覽",
+      "image": "Rendset 的 Web Responsive 工作區，顯示合成色彩圖及交付設定。",
+      "workflow": "三種交付，一次預檢",
+      "workflowLead": "依照交付對象選擇內建範本。每個範本都沿用相同的預檢與本機匯出流程。",
+      "handoffs": [
+        [
+          "Web Responsive",
+          "依響應式版面輸出多種寬度，透明與不透明素材分別套用適合的格式。"
+        ],
+        [
+          "iOS Asset Catalog",
+          "輸出命名好的 imageset、1x／2x／3x 圖片與 Contents.json。"
+        ],
+        [
+          "Android Densities",
+          "輸出 mdpi 到 xxxhdpi 的 PNG，整理到對應的 drawable 資料夾。"
+        ]
+      ],
+      "proof": "看過成果，再決定怎麼輸出",
+      "proofLead": "檢查來源、對照實際編碼畫面和檔案大小。即使重試，也會保護目的地的既有檔案。",
+      "examples": "查看實測範例",
+      "quickImage": "快速轉檔工作區，顯示 JPEG、原始尺寸、畫質及透明度選項。"
+    }
+  },
+  "features": {
+    "en": {
+      "nav": "Features",
+      "title": "Image delivery, from batch to handoff",
+      "lead": "Rendset brings conversion, preflight, and platform-specific image delivery into one native Mac workspace.",
+      "sections": [
+        [
+          "convert",
+          "Quick Convert",
+          "<p>Choose one output format for a batch. Keep original dimensions or resize by width, bounds, percentage, or longest edge. Preserve transparency when the format supports it, or deliberately choose a fill for an opaque format. [[quick-convert]]</p>"
+        ],
+        [
+          "recipes",
+          "Reusable Recipes",
+          "<p>Choose a built-in Web, iOS, or Android recipe, or save a custom variant with its own dimensions, formats, and naming rules. Review the resulting handoff structure before export.</p>[[image:web-handoff|Web Responsive workspace with the original source and recipe inspector|A real Rendset workspace with a synthetic source.]]<p>[[recipes]]</p>"
+        ],
+        [
+          "review",
+          "Review and recover",
+          "<p>Compare an actual encoded preview with the source, then check byte counts, warnings, and destination paths. An export can be cancelled and retried. Assembled outputs are published only after the entire batch succeeds. [[examples]]</p>"
+        ]
+      ]
+    },
+    "zh-TW": {
+      "nav": "功能",
+      "title": "從批次轉檔到素材交付",
+      "lead": "Rendset 把轉檔、預檢與平台交付放在同一個 Mac 工作區。",
+      "sections": [
+        [
+          "convert",
+          "快速轉檔",
+          "<p>為整批選擇一種格式。可保留原尺寸，或按寬度、尺寸上限、百分比、最長邊縮放。支援透明度的格式可以保留透明，其他格式則可明確指定填色。[[quick-convert]]</p>"
+        ],
+        [
+          "recipes",
+          "可重複使用的範本",
+          "<p>選擇內建 Web、iOS 或 Android 範本，也可依交付需求另存自訂尺寸、格式及命名規則。匯出前先檢查交付的資料夾與檔名。</p>[[image:web-handoff|Web Responsive 工作區，顯示原始素材及範本設定|Rendset 實機畫面，使用合成圖片。]]<p>[[recipes]]</p>"
+        ],
+        [
+          "review",
+          "檢查與復原",
+          "<p>對照實際編碼預覽與原圖，並核對位元組數、警告及目的地。匯出可以取消後重試，整批成功才會寫出完整交付檔。[[examples]]</p>"
+        ]
+      ]
+    }
+  },
+  "docs": {
+    "en": {
+      "nav": "Docs",
+      "title": "Rendset documentation",
+      "lead": "Find a workflow, check a format, or diagnose an export. Instructions describe the local candidate.",
+      "sections": [
+        [
+          "workflow",
+          "Workflow at a glance",
+          "<p>Choose Quick Convert for one format or a Recipe for a platform handoff. Add sources, read the output preflight, then export to a new or empty destination.</p>"
+        ],
+        [
+          "quick-convert",
+          "Quick Convert",
+          "<p>Choose one target format for your whole batch and preview actual outputs. [[quick-convert]]</p>"
+        ],
+        [
+          "built-in",
+          "Built-in Recipes",
+          "<p>Web Responsive, iOS Asset Catalog, and Android Densities are described in [[recipes]].</p>"
+        ],
+        [
+          "schema",
+          "Recipe JSON v1",
+          "<p>The interchange example and allowed fields are in [[recipes]].</p>"
+        ],
+        [
+          "limits",
+          "Limits and recovery",
+          "<p>See [[formats]] for exact limits and [[troubleshooting]] for empty destinations and retry.</p>"
+        ]
+      ]
+    },
+    "zh-TW": {
+      "nav": "使用文件",
+      "title": "Rendset 使用文件",
+      "lead": "查找操作流程、格式限制與匯出問題。文件以已驗證的本機候選版為準。",
+      "sections": [
+        [
+          "workflow",
+          "工作流程",
+          "<p>單一格式用快速轉檔，平台交付用範本。加入來源、檢查輸出預檢，再匯出到新的或空白資料夾。</p>"
+        ],
+        [
+          "quick-convert",
+          "快速轉檔",
+          "<p>為整批選擇同一種格式，並先預覽實際輸出。[[quick-convert]]</p>"
+        ],
+        [
+          "built-in",
+          "內建 Recipe",
+          "<p>Web Responsive、iOS Asset Catalog 和 Android Densities 的行為見[[recipes]]。</p>"
+        ],
+        [
+          "schema",
+          "Recipe JSON v1",
+          "<p>交換格式範例及欄位規則見[[recipes]]。</p>"
+        ],
+        [
+          "limits",
+          "限制與復原",
+          "<p>實際限制請見[[formats]]，空白目的地與重試操作請見[[troubleshooting]]。</p>"
+        ]
+      ]
+    }
+  },
+  "start": {
+    "en": {
+      "nav": "Quick start",
+      "title": "First batch in Rendset",
+      "lead": "Follow the verified workflow from selecting images to checking a finished output.",
+      "sections": [
+        [
+          "before",
+          "Before you begin",
+          "<p>These steps assume you already have an authorized local candidate. The public site currently offers documentation. [[beta]]</p>"
+        ],
+        [
+          "steps",
+          "Convert a batch",
+          "<ol><li>In the sidebar choose <strong>Quick Convert</strong>.</li><li>Press <kbd>⌘O</kbd> or choose Add Assets. Select supported static images or a folder.</li><li>Choose the output format. Try PNG for transparency, or JPEG for an opaque photo. Leave resize at Original size for this first run.</li><li>Choose a source and use <strong>Compare quality</strong> or <kbd>⌘⇧C</kbd>. Read the size and any warning in the comparison.</li><li>Review Output. Press <kbd>⌘⇧E</kbd> and choose a new or empty destination folder.</li><li>When the batch completes, use Reveal in Finder and open an output to verify size and appearance.</li></ol>"
+        ],
+        [
+          "handoff",
+          "Prepare a platform handoff",
+          "<p>Keep your sources loaded. Choose a built-in Recipe, then switch to Output to review dimensions and paths before exporting. [[recipes]]</p>"
+        ]
+      ]
+    },
+    "zh-TW": {
+      "nav": "快速開始",
+      "title": "在 Rendset 完成第一批轉檔",
+      "lead": "從選擇圖片到重新檢查匯出成果，依照已實測的操作走一遍。",
+      "sections": [
+        [
+          "before",
+          "開始前",
+          "<p>以下步驟適用於已持有經授權本機候選版的使用者。公開官網現階段提供產品資訊與文件。[[beta]]</p>"
+        ],
+        [
+          "steps",
+          "批次轉檔",
+          "<ol><li>在側欄選擇<strong>快速轉檔</strong>。</li><li>按 <kbd>⌘O</kbd> 或加入素材，選取支援的靜態圖片或資料夾。</li><li>選輸出格式。透明圖可先用 PNG，不透明照片可先試 JPEG。第一次保留原始尺寸。</li><li>選取來源，點<strong>比較畫質</strong>或按 <kbd>⌘⇧C</kbd>，查看大小與警告。</li><li>切到「輸出」檢查。按 <kbd>⌘⇧E</kbd>，選新的或空白的目的地。</li><li>完成後按「在 Finder 中顯示」，開啟一份輸出檢查尺寸與外觀。</li></ol>"
+        ],
+        [
+          "handoff",
+          "整理平台交付檔",
+          "<p>保留已加入的來源，切到所需的內建範本，再到「輸出」核對尺寸及路徑。[[recipes]]</p>"
+        ]
+      ]
+    }
+  },
+  "quick-convert": {
+    "en": {
+      "nav": "Quick Convert",
+      "title": "Batch conversion and size control",
+      "lead": "Choose one output format, set constraints that match the file’s use, and inspect what the encoder actually produces.",
+      "sections": [
+        [
+          "resize",
+          "Resize and aspect ratio",
+          "<p>Original size is the default. Choose Width, Fit within dimensions, Percentage, or Longest edge to resize while preserving aspect ratio. A 50% scale takes 640 × 480 down to 320 × 240. Enlargement is off by default. Enable it only when the delivery calls for larger pixel dimensions; it does not recover detail.</p>"
+        ],
+        [
+          "quality",
+          "Quality and file targets",
+          "<p>Lossy output offers Balanced, Maximum quality, and Smallest file. Optional per-file targets in KiB try lower quality at the same dimensions; some images exceed the target even then. The app reports the actual bytes and a warning. PNG and lossless WebP preserve the processed pixels and do not offer file-size targets. Enabling lossless WebP clears the target.</p>[[image:lossless|WebP selected with lossless mode enabled|When lossless WebP is enabled, the size target is hidden.]]"
+        ],
+        [
+          "alpha",
+          "Transparency, fill and metadata",
+          "<p>PNG and WebP can keep alpha. For JPEG or AVIF in Quick Convert, choose white or black fill when you intend to flatten a transparent source. Otherwise preflight blocks export. Rendset normalizes to sRGB and strips source EXIF and GPS. Keep originals if you need those fields or the source color profile.</p>"
+        ],
+        [
+          "compare",
+          "Compare and verify",
+          "<p>Use Compare quality for the selected source. Compare encoded and source pixels visually, then read original and output bytes and the amount saved. When size is strict, reduce dimensions or choose a different format and compare again. [[examples]]</p>"
+        ]
+      ]
+    },
+    "zh-TW": {
+      "nav": "快速轉檔",
+      "title": "批次轉檔、畫質與大小控制",
+      "lead": "為整批選擇一種格式，依使用情境調整條件，再看編碼後的實際結果。",
+      "sections": [
+        [
+          "resize",
+          "尺寸與長寬比",
+          "<p>預設保留原尺寸。也可按指定寬度、限制寬高、百分比或最長邊調整，長寬比會保留。640 × 480 設為 50% 後是 320 × 240。預設防止放大，需要較大像素尺寸時才主動允許，放大不會還原細節。</p>"
+        ],
+        [
+          "quality",
+          "畫質與檔案大小目標",
+          "<p>有損格式有平衡、最高畫質、最小檔案三個選項。設定每檔 KiB 目標時，Rendset 會在同一尺寸下嘗試較低畫質。遇到無法達標的圖片，仍會顯示實際大小及未達標警告。PNG 和無損 WebP 保留處理後的像素，不提供大小目標。開啟無損 WebP 會清除原目標。</p>[[image:lossless|選擇 WebP 並開啟無損模式|開啟無損 WebP 後，目標大小會從設定中移除。]]"
+        ],
+        [
+          "alpha",
+          "透明度、填色與中繼資料",
+          "<p>PNG 與 WebP 可保留透明度。快速轉檔用 JPEG 或 AVIF 輸出透明圖時，只有明確選白底或黑底才會去除透明度，否則預檢會擋下輸出。輸出轉成 sRGB 並移除來源的 EXIF、GPS。需要這些資訊或原色彩描述時請保留原檔。</p>"
+        ],
+        [
+          "compare",
+          "比較與核對",
+          "<p>選一張來源，按「比較畫質」。先看編碼前後畫面，再讀原始大小、輸出大小與節省量。若大小有硬性限制，改小尺寸或換格式後再比較。[[examples]]</p>"
+        ]
+      ]
+    }
+  },
+  "recipes": {
+    "en": {
+      "nav": "Platform Recipes",
+      "title": "Recipes for Web, iOS and Android",
+      "lead": "See the generated widths, scale variants, directories, and naming rules before handing work to engineering.",
+      "sections": [
+        [
+          "web",
+          "Web Responsive",
+          "<p>Generates 480, 768, 1280, and 1920 px widths when the source fits. Larger widths are skipped and called out in preflight. Opaque images use AVIF, WebP, and JPEG. Transparent images use WebP and PNG. Review relative paths in Output before export.</p>"
+        ],
+        [
+          "ios",
+          "iOS Asset Catalog",
+          "<p>Treats the source as 3x. For a 2160 px wide fixture, Output lists 720, 1440, and 2160 px PNGs at 1x, 2x, and 3x inside an imageset, plus Contents.json.</p>"
+        ],
+        [
+          "android",
+          "Android Densities",
+          "<p>Treats the source as xxxhdpi. A 2160 px wide source produces 540, 810, 1080, 1620, and 2160 px PNGs in the mdpi, hdpi, xhdpi, xxhdpi, and xxxhdpi drawable folders.</p>"
+        ],
+        [
+          "custom",
+          "Customize and exchange a Recipe",
+          "<p>Use Customize on a built-in recipe to create an editable copy. Inspect the generated paths after changing formats or targets. Import Recipe accepts JSON v1. Here is a minimal web example.</p><pre><code>{\n  \"schemaVersion\": 1,\n  \"name\": \"Web Asset\",\n  \"platform\": \"web\",\n  \"sourceScale\": 1,\n  \"targets\": [{\"kind\": \"width\", \"value\": 1280}],\n  \"formats\": [{\"type\": \"webp\", \"when\": \"always\"}],\n  \"quality\": \"balanced\",\n  \"path\": \"web/{name}-{width}w.{ext}\",\n  \"policies\": {\"upscale\": \"deny\", \"color\": \"sRGB\", \"metadata\": \"strip\"}\n}</code></pre><p>Supported target kinds are width, scale, and density where appropriate. Format conditions are always, opaque, and transparent. Absolute paths, parent-directory traversal, collisions, and newer schemas are rejected.</p>"
+        ]
+      ]
+    },
+    "zh-TW": {
+      "nav": "平台交付範本",
+      "title": "Web、iOS 與 Android 交付範本",
+      "lead": "交付工程端前，先確認輸出寬度、倍率、資料夾與檔名。",
+      "sections": [
+        [
+          "web",
+          "Web Responsive",
+          "<p>來源夠大時，輸出 480、768、1280、1920 像素寬。超過原圖的尺寸會略過並顯示警告。不透明來源輸出 AVIF、WebP、JPEG，透明來源輸出 WebP、PNG。匯出前可在「輸出」看每個相對路徑。</p>"
+        ],
+        [
+          "ios",
+          "iOS Asset Catalog",
+          "<p>預設將來源視為 3x。2160 像素寬的實測素材會列出 720、1440、2160 像素的 1x／2x／3x PNG，整理到 imageset，並附 Contents.json。</p>"
+        ],
+        [
+          "android",
+          "Android Densities",
+          "<p>預設將來源視為 xxxhdpi。2160 像素寬的來源會產生 540、810、1080、1620、2160 像素的 PNG，分別放到 mdpi、hdpi、xhdpi、xxhdpi、xxxhdpi 的 drawable 資料夾。</p>"
+        ],
+        [
+          "custom",
+          "自訂與交換範本",
+          "<p>在內建範本按「自訂」建立可編輯副本。改格式或目標後，重新核對輸出路徑。「匯入範本」支援 JSON v1。以下是最小 Web 範例。</p><pre><code>{\n  \"schemaVersion\": 1,\n  \"name\": \"Web Asset\",\n  \"platform\": \"web\",\n  \"sourceScale\": 1,\n  \"targets\": [{\"kind\": \"width\", \"value\": 1280}],\n  \"formats\": [{\"type\": \"webp\", \"when\": \"always\"}],\n  \"quality\": \"balanced\",\n  \"path\": \"web/{name}-{width}w.{ext}\",\n  \"policies\": {\"upscale\": \"deny\", \"color\": \"sRGB\", \"metadata\": \"strip\"}\n}</code></pre><p>依平台可使用 width、scale、density 作為目標種類。格式條件為 always、opaque、transparent。絕對路徑、跨出目錄、同名衝突和新版 schema 會被拒絕。</p>"
+        ]
+      ]
+    }
+  },
+  "formats": {
+    "en": {
+      "nav": "Formats and limits",
+      "title": "Format support and limits",
+      "lead": "Check which files you can import, when transparency survives, and what the local safety limits are.",
+      "sections": [
+        [
+          "input",
+          "Inputs",
+          "<p>Supported static inputs include JPEG, PNG, WebP, HEIC, HEIF, and AVIF. Camera RAW may import if your version of macOS supports the camera and file. Animated images, SVG, PSD, video and audio are outside this workflow. Source files are left in place.</p>"
+        ],
+        [
+          "outputs",
+          "Quick Convert outputs",
+          "<div class=\"table-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Quick Convert format table\"><table><thead><tr><th scope=\"col\">Format</th><th scope=\"col\">Alpha</th><th scope=\"col\">Encoding controls</th></tr></thead><tbody><tr><th scope=\"row\">JPEG</th><td>White or black fill for transparent sources</td><td>Lossy quality and optional KiB target</td></tr><tr><th scope=\"row\">PNG</th><td>Preserved</td><td>Lossless processed pixels</td></tr><tr><th scope=\"row\">WebP</th><td>Preserved</td><td>Lossy quality and optional KiB target, or lossless</td></tr><tr><th scope=\"row\">AVIF</th><td>White or black fill for transparent sources</td><td>Lossy quality and optional KiB target</td></tr></tbody></table></div><p>Recipes may choose different formats per source. All outputs are normalized to sRGB and source EXIF and GPS are removed. See [[quick-convert]].</p>"
+        ],
+        [
+          "limits",
+          "Local safety limits",
+          "<ul><li>Per source: 100 MiB, 80 million pixels and 16,384 pixels per edge. WebP allows 16,383 per edge.</li><li>Per batch: 100 assets and 2,400 outputs. A folder scan checks up to 10,000 entries.</li><li>Recipe JSON: up to 1 MiB and 24 targets. Symlinks are skipped.</li><li>Target platform is Apple silicon and macOS 15 or later. Exact-device and OS certification is pending as described in [[beta]].</li></ul>"
+        ]
+      ]
+    },
+    "zh-TW": {
+      "nav": "格式與限制",
+      "title": "格式支援與限制",
+      "lead": "了解可加入的檔案、保留透明度的條件，以及本機安全限制。",
+      "sections": [
+        [
+          "input",
+          "來源格式",
+          "<p>可加入靜態 JPEG、PNG、WebP、HEIC、HEIF、AVIF。Camera RAW 取決於 macOS 是否支援該相機與檔案。動畫、SVG、PSD、影片和音訊不在這套流程中。來源檔會留在原位。</p>"
+        ],
+        [
+          "outputs",
+          "快速轉檔輸出",
+          "<div class=\"table-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"快速轉檔格式表\"><table><thead><tr><th scope=\"col\">格式</th><th scope=\"col\">透明度</th><th scope=\"col\">編碼選項</th></tr></thead><tbody><tr><th scope=\"row\">JPEG</th><td>透明來源需指定白底或黑底</td><td>有損畫質，可試 KiB 目標</td></tr><tr><th scope=\"row\">PNG</th><td>保留</td><td>無損編碼處理後像素</td></tr><tr><th scope=\"row\">WebP</th><td>保留</td><td>可用有損及 KiB 目標，或改用無損</td></tr><tr><th scope=\"row\">AVIF</th><td>透明來源需指定白底或黑底</td><td>有損畫質，可試 KiB 目標</td></tr></tbody></table></div><p>範本可依來源選擇不同格式。輸出統一轉換成 sRGB，移除來源 EXIF 及 GPS。詳見[[quick-convert]]。</p>"
+        ],
+        [
+          "limits",
+          "本機安全上限",
+          "<ul><li>單張來源最多 100 MiB、8,000 萬像素、每邊 16,384 像素。WebP 每邊最多 16,383 像素。</li><li>每批最多 100 個素材及 2,400 份輸出。資料夾最多檢查 10,000 個項目。</li><li>Recipe JSON 最多 1 MiB、24 個目標。符號連結會略過。</li><li>目標是 Apple 晶片、macOS 15 以上。各裝置及系統版本的發行驗證進度見[[beta]]。</li></ul>"
+        ]
+      ]
+    }
+  },
+  "examples": {
+    "en": {
+      "nav": "Verified examples",
+      "title": "What a successful handoff looks like",
+      "lead": "Examples use deliberately generated images, and show reported and independently checked output.",
+      "sections": [
+        [
+          "photo",
+          "A transparent source to an opaque JPEG",
+          "<p>Start with a transparent 640 × 480 PNG. Quick Convert blocks JPEG by default. Choose white fill and 50% scaling. The resulting JPEG is 320 × 240 and 2,416 bytes. Rendset correctly marks a 1 KiB target as missed. This is a specific fixture, so the byte count varies with the image.</p>"
+        ],
+        [
+          "web",
+          "A source for a responsive layout",
+          "<p>A 2160 × 1440 opaque source is previewed as 12 outputs in Web Responsive: four widths across AVIF, WebP, and JPEG. The same source gives three PNG renditions for iOS and five density variants for Android. The app inspector lists output dimensions and paths before writing.</p>[[image:web-handoff|Rendset displays one 2160 × 1440 source for the Web Responsive recipe|Synthetic fixture in the actual Web Responsive workspace.]]"
+        ],
+        [
+          "retry",
+          "A cancelled batch and a clean retry",
+          "<p>A 21-image AVIF batch was cancelled during encoding. The destination stayed empty. Retry published 21 files, and trying that same populated destination again was refused. All 21 file checksums stayed the same.</p>[[image:cancelled|Rendset showing a cancelled batch and the Retry control|Cancellation leaves no incomplete handoff and offers Retry.]]"
+        ]
+      ]
+    },
+    "zh-TW": {
+      "nav": "實測範例",
+      "title": "實際交付長什麼樣",
+      "lead": "以人工合成素材示範，並用匯出後的檔案核對畫面與實際值。",
+      "sections": [
+        [
+          "photo",
+          "從透明來源到白底 JPEG",
+          "<p>以透明 640 × 480 PNG 開始，快速轉檔預設會阻擋 JPEG。明確選白底與 50% 縮放後，實際輸出為 320 × 240、2,416 bytes 的 JPEG。目標設為 1 KiB 時會正確警告未達標。這是單一合成素材的結果，其他圖片的大小會不同。</p>"
+        ],
+        [
+          "web",
+          "同一來源交付多種寬度",
+          "<p>2160 × 1440 不透明來源走 Web Responsive，會預檢 12 個輸出，也就是 4 種寬度各 3 種格式：AVIF、WebP 和 JPEG。同一素材切到 iOS 會列出 3 種倍率的 PNG，切到 Android 會列出 5 種密度。在寫檔前即可查到尺寸與路徑。</p>[[image:web-handoff|Rendset 工作區顯示 2160 × 1440 來源與 Web Responsive 範本|Web Responsive 的實際工作區，使用合成素材。]]"
+        ],
+        [
+          "retry",
+          "取消整批，再從乾淨狀態重試",
+          "<p>21 張圖片的 AVIF 批次在編碼時取消，目的地維持空白。按重試後產生 21 檔，再次選擇同一個已有檔案的目的地會被拒絕。21 檔的校驗碼全數一致。</p>[[image:cancelled|Rendset 顯示匯出已取消及重試按鈕|取消時不會留下部分交付檔，並可按重試。]]"
+        ]
+      ]
+    }
+  },
+  "troubleshooting": {
+    "en": {
+      "nav": "FAQ and troubleshooting",
+      "title": "Troubleshoot a Rendset export",
+      "lead": "Start with the preflight warning, then verify your format, source, and destination.",
+      "sections": [
+        [
+          "preflight",
+          "Before the batch starts",
+          "<details><summary>Why is Export disabled?</summary><p>Confirm at least one valid source is listed. If JPEG or AVIF encounters alpha, use PNG or WebP or choose a fill. Review skipped sizes and remove same-name collisions before exporting.</p></details><details><summary>Why are some widths missing?</summary><p>Recipes skip widths larger than the source by default. Use a larger source or use a custom Recipe with smaller targets.</p></details>"
+        ],
+        [
+          "recovery",
+          "After cancellation or failure",
+          "<p>Read the activity message before retrying. For a corrupted source, reopen it in another app or remove it. When the destination exists, choose another new or empty folder. The operating system may show a Replace dialog. Rendset’s own checks still refuse a populated destination.</p>[[image:collision|Rendset shows a destination error and asks for a new or empty folder|Rendset rejects a populated destination after the native save prompt.]]"
+        ],
+        [
+          "limits",
+          "Size and compatibility questions",
+          "<details><summary>Why did the image exceed my target?</summary><p>The target reduces quality within a bounded search at the requested dimensions. Change format or dimensions to lower bytes further.</p></details><details><summary>Can I use animated WebP or SVG?</summary><p>This workflow covers supported static raster sources. Check [[formats]] for limits and RAW cases.</p></details>"
+        ]
+      ]
+    },
+    "zh-TW": {
+      "nav": "常見問題與故障排除",
+      "title": "排除 Rendset 匯出問題",
+      "lead": "先讀預檢警告，再逐項檢查格式、來源與目的地。",
+      "sections": [
+        [
+          "preflight",
+          "開始匯出前",
+          "<details><summary>為什麼匯出按鈕不能按？</summary><p>先確認清單至少有一份有效來源。JPEG 或 AVIF 碰到透明來源時，可改用 PNG、WebP，或指定填色。也請檢查略過的尺寸，排除同名輸出。</p></details><details><summary>為什麼有些寬度沒輸出？</summary><p>範本預設略過超出來源的寬度。可換較大的來源，或用自訂範本縮小目標。</p></details>"
+        ],
+        [
+          "recovery",
+          "取消或失敗後",
+          "<p>重試前先讀進度區的提示。來源毀損時，先用其他 App 確認可開啟，或移出佇列。目的地已有檔案時，請改選新的或空白資料夾。即使系統出現取代提示，Rendset 仍會拒絕已有內容的目的地。</p>[[image:collision|Rendset 顯示目的地錯誤，要求新資料夾或空白資料夾|原生儲存面板後，Rendset 仍會拒絕有內容的目的地。]]"
+        ],
+        [
+          "limits",
+          "大小與相容性",
+          "<details><summary>為什麼還是超過檔案大小目標？</summary><p>目標只會在原訂尺寸下有限度調低畫質。要再縮小大小，可以改尺寸或格式。</p></details><details><summary>能處理動態 WebP 或 SVG 嗎？</summary><p>這套流程處理支援的靜態點陣圖。RAW 等例外與限制請見[[formats]]。</p></details>"
+        ]
+      ]
+    }
+  },
+  "beta": {
+    "en": {
+      "nav": "Release status",
+      "title": "Rendset release status",
+      "lead": "The website and user guides are public. The Mac app is still a local candidate, and a public download is pending.",
+      "sections": [
+        [
+          "download",
+          "Installation and downloads",
+          "<p>There is no public installer or download link. If you already have an authorized candidate, use the installation instructions supplied with that candidate. Target hardware is an Apple silicon Mac with macOS 15 or later. Clean-machine macOS 15 verification is still pending.</p>"
+        ],
+        [
+          "release",
+          "Before a public app release",
+          "<p>Developer ID signing, notarization, and Gatekeeper verification are pending. The public application license, distribution materials, and third-party notices still require final approval. Read [[open-source]] for distribution commitments or [[changelog]] for what was tested locally.</p>"
+        ]
+      ]
+    },
+    "zh-TW": {
+      "nav": "發布狀態",
+      "title": "Rendset 發布狀態",
+      "lead": "官網與使用文件已公開。Mac App 仍在本機候選階段，尚未開放下載。",
+      "sections": [
+        [
+          "download",
+          "安裝與下載",
+          "<p>目前沒有公開安裝檔或下載連結。已經持有經授權候選版時，請依該版本所附的安裝說明操作。目標平台是 Apple 晶片的 Mac、macOS 15 以上，乾淨環境的 macOS 15 安裝仍待驗證。</p>"
+        ],
+        [
+          "release",
+          "正式公開 App 之前",
+          "<p>Developer ID 簽署、公證、Gatekeeper 驗證仍待完成，App 授權、發行所需資料與第三方聲明也尚待核准。發行承諾見[[open-source]]，本機候選成果見[[changelog]]。</p>"
+        ]
+      ]
+    }
+  },
+  "privacy": {
+    "en": {
+      "nav": "Privacy",
+      "title": "Privacy at the desktop and on the site",
+      "lead": "Understand where your files are processed and what the website collects.",
+      "sections": [
+        [
+          "app",
+          "Rendset for macOS",
+          "<p>Source images and generated assets are processed on your Mac. Rendset does not upload them, include behavioral analytics, or automatically submit diagnostics. Source files are not modified. Private snapshots, normalized images, and staged files are normally removed after success, failure or cancellation. A crash or forced quit may leave temporary data. Successful handoffs remain until you delete them.</p>"
+        ],
+        [
+          "website",
+          "GitHub Pages website",
+          "<p>The site has no analytics, submission forms, advertising trackers or external font requests. Documentation search filters text in your browser. GitHub Pages may record visitor IP addresses for security. See the <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub Privacy Statement</a>.</p>"
+        ]
+      ]
+    },
+    "zh-TW": {
+      "nav": "隱私",
+      "title": "App 與官網的隱私",
+      "lead": "了解檔案在哪裡處理，以及瀏覽網站時會留下哪些資訊。",
+      "sections": [
+        [
+          "app",
+          "Rendset macOS App",
+          "<p>來源圖片和產出都在 Mac 上處理。Rendset 不會上傳圖片、不含行為分析，也不會自動上傳診斷資訊。原檔不會修改。私有快照、正規化影像及暫存檔一般會在完成、失敗或取消後移除。當機或強制結束可能留下暫存資料，成功的交付檔則會保留到手動刪除為止。</p>"
+        ],
+        [
+          "website",
+          "GitHub Pages 官網",
+          "<p>網站沒有分析追蹤、外部表單、廣告追蹤或外部字型請求。文件搜尋只在瀏覽器內篩選文字。基於安全目的，GitHub Pages 可能記錄訪客 IP 位址。詳見 <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub 隱私聲明</a>。</p>"
+        ]
+      ]
+    }
+  },
+  "security": {
+    "en": {
+      "nav": "Safety",
+      "title": "File protection and safe recovery",
+      "lead": "Read what happens to source files, destinations, and staged outputs when you export or cancel.",
+      "sections": [
+        [
+          "source",
+          "Source protection",
+          "<p>Source files are inspected locally and are not changed. Rendset skips symbolic links, rejects unsafe recipe paths, and can reject changed sources after import. Recover by removing and adding a verified source again.</p>"
+        ],
+        [
+          "publish",
+          "Destination protection",
+          "<p>Use a new or empty destination for each run. Outputs are prepared in a staging directory and published together after success. Existing files are protected, and cancelling an export normally removes its staged outputs.</p>"
+        ],
+        [
+          "recovery",
+          "Crash recovery",
+          "<p>A forced quit or system crash can leave local temporary files. Verify the app has exited and keep your source images and finished destination before removing a confirmed incomplete staging folder. See [[troubleshooting]] and [[support]].</p>"
+        ]
+      ]
+    },
+    "zh-TW": {
+      "nav": "安全",
+      "title": "檔案保護與安全復原",
+      "lead": "了解匯出或取消後，來源、目的地和暫存產物如何處理。",
+      "sections": [
+        [
+          "source",
+          "來源保護",
+          "<p>來源檔只在本機讀取，不會被改寫。Rendset 會略過符號連結、拒絕不安全的範本路徑，匯入後來源有變更也可能拒絕匯出。可移除該來源，確認檔案後再重新加入。</p>"
+        ],
+        [
+          "publish",
+          "目的地保護",
+          "<p>每次選新的或空白的目的地。Rendset 先在暫存區準備輸出，整批成功才一起寫出。既有檔案不會覆寫，取消期間的暫存產物也會依正常流程清除。</p>"
+        ],
+        [
+          "recovery",
+          "當機後的復原",
+          "<p>強制結束或系統當機可能留下本機暫存檔。移除確認未完成的暫存資料夾前，先確認 App 已結束，並保留來源圖片與完成的交付成果。詳見[[troubleshooting]]與[[support]]。</p>"
+        ]
+      ]
+    }
+  },
+  "open-source": {
+    "en": {
+      "nav": "Third-party notices",
+      "title": "Website source and third-party notices",
+      "lead": "The public website and the application distribution have separate source and licensing scopes.",
+      "sections": [
+        [
+          "website",
+          "Website",
+          "<p>The <a href=\"https://github.com/hungchihsueh/rendset-site\">public website repository</a> contains the site’s static pages, documentation, and synthetic screenshots. The earlier website used Next.js, React, Tailwind CSS and Inter under their applicable licenses. The existing <a href=\"/rendset-site/licenses/Inter-OFL.txt\">Inter SIL Open Font License 1.1 notice</a> remains available. This site version uses system fonts.</p>"
+        ],
+        [
+          "ffmpeg",
+          "FFmpeg and distribution",
+          "<p>FFmpeg is a separate open-source project. Its license depends on the exact build. The planned release configuration is reproducible and image-only, with GPL and nonfree features disabled. Its release gate checks libaom-av1, libwebp, mjpeg, and png and rejects builds that enable GPL or nonfree components.</p><p>A downloadable distribution that includes FFmpeg will identify the exact version, corresponding source, build configuration, changes, copyright notices and license texts. See <a href=\"https://ffmpeg.org/legal.html\">FFmpeg’s legal guidance</a>. App source, binaries and a public App license are pending approval.</p>"
+        ]
+      ]
+    },
+    "zh-TW": {
+      "nav": "第三方聲明",
+      "title": "官網原始碼與第三方聲明",
+      "lead": "公開官網與 App 發行的原始碼及授權適用範圍不同。",
+      "sections": [
+        [
+          "website",
+          "公開官網",
+          "<p><a href=\"https://github.com/hungchihsueh/rendset-site\">公開官網 repo</a> 包含網站靜態頁、文件與合成素材的截圖。上一版網站使用 Next.js、React、Tailwind CSS、Inter，適用各自授權。既有 <a href=\"/rendset-site/licenses/Inter-OFL.txt\">Inter SIL Open Font License 1.1 聲明</a> 仍可查閱。新版使用系統字型。</p>"
+        ],
+        [
+          "ffmpeg",
+          "FFmpeg 與發行",
+          "<p>FFmpeg 是獨立的開源專案，適用授權取決於實際建置。預定發行版本採可重現的圖片用途配置，停用 GPL 與 nonfree 功能。發行前會檢查 libaom-av1、libwebp、mjpeg、png 編碼器，並拒絕啟用 GPL 或 nonfree 元件的版本。</p><p>日後提供內含 FFmpeg 的下載時，會標示精確版本、對應原始碼、建置設定、修改、著作權與授權文字。詳見 <a href=\"https://ffmpeg.org/legal.html\">FFmpeg 授權說明</a>。App 原始碼、二進位檔與公開授權仍待核准。</p>"
+        ]
+      ]
+    }
+  },
+  "changelog": {
+    "en": {
+      "nav": "Changes and roadmap",
+      "title": "Candidate changes and roadmap",
+      "lead": "See which workflows have been verified locally and which release checks are still open.",
+      "sections": [
+        [
+          "candidate",
+          "December 26, 2026 · Local candidate",
+          "<ul><li>Native workspace with a source queue, format settings, output preview, comparison and keyboard shortcuts.</li><li>Quick Convert with resizing, transparency controls, lossy or supported lossless output, and advisory file-size targets.</li><li>Verified locally with synthetic material: platform previews, scale and byte readback, batch cancellation, retry and destination protection.</li></ul>"
+        ],
+        [
+          "website",
+          "Public website",
+          "<p>The GitHub Pages site provides bilingual guidance about this candidate. Follow [[beta]] for public download status.</p>"
+        ],
+        [
+          "roadmap",
+          "Release work still open",
+          "<ul><li>Finish clean Mac installation, signing, notarization, and Gatekeeper verification.</li><li>Complete keyboard and VoiceOver coverage, testing with Reduce Motion, and compatibility checks.</li><li>Confirm App licensing and corresponding FFmpeg distribution materials.</li></ul>"
+        ]
+      ]
+    },
+    "zh-TW": {
+      "nav": "版本與規劃",
+      "title": "候選版變更與後續規劃",
+      "lead": "查看本機已驗證的工作流程，以及仍未完成的發行條件。",
+      "sections": [
+        [
+          "candidate",
+          "2026 年 12 月 26 日・本機候選版",
+          "<ul><li>原生工作區整合來源佇列、格式設定、輸出預覽、畫質比較與鍵盤快捷鍵。</li><li>快速轉檔提供縮放、透明度控制、有損或支援格式的無損輸出，以及可提示未達標的檔案大小目標。</li><li>已用合成素材本機驗證平台預覽、輸出尺寸與檔案大小、取消、重試及目的地保護。</li></ul>"
+        ],
+        [
+          "website",
+          "公開官網",
+          "<p>GitHub Pages 官網提供候選版的雙語產品說明與文件。公開下載狀態請見[[beta]]。</p>"
+        ],
+        [
+          "roadmap",
+          "仍待完成的發行工作",
+          "<ul><li>完成乾淨 Mac 安裝、簽署、公證與 Gatekeeper 驗證。</li><li>補齊鍵盤、VoiceOver、減少動態效果與相容性驗證。</li><li>確認 App 授權與 FFmpeg 對應發行資料。</li></ul>"
+        ]
+      ]
+    }
+  },
+  "support": {
+    "en": {
+      "nav": "Support",
+      "title": "Get help or prepare a report",
+      "lead": "Resolve common cases, or collect the minimum information needed to describe an issue.",
+      "sections": [
+        [
+          "help",
+          "Resolve a workflow issue",
+          "<p>Start with [[troubleshooting]], [[formats]], and [[beta]]. For layout and naming questions, reproduce the issue with a small synthetic image and an empty destination.</p>"
+        ],
+        [
+          "report",
+          "What to record",
+          "<p>Note the macOS version, candidate version shown in About, selected recipe or format, exact steps, expected result, and what appeared. Use a synthetic reproduction or a cropped screenshot with paths, account names and customer information removed. If you already have an authorized candidate handoff, use the contact channel supplied with it. Public App support and issue intake are pending.</p>"
+        ]
+      ]
+    },
+    "zh-TW": {
+      "nav": "支援",
+      "title": "尋找協助與準備回報",
+      "lead": "先處理常見問題，或整理足以說明問題的最少資訊。",
+      "sections": [
+        [
+          "help",
+          "先排除操作問題",
+          "<p>先看[[troubleshooting]]、[[formats]]及[[beta]]。若是版面或命名問題，可以用一份小型合成圖片、搭配空白目的地重現。</p>"
+        ],
+        [
+          "report",
+          "回報時可記錄的資料",
+          "<p>記下 macOS 版本、「關於」頁中的候選版本、範本或格式、重現步驟、預期與實際結果。改用合成素材重現，或截去路徑、帳號、客戶資訊。若候選版已提供授權回報管道，可依該版本的交接說明回報。App 的公開支援與問題收件仍待開放。</p>"
+        ]
+      ]
+    }
+  }
+}

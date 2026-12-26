@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Choose one output format, set constraints that match the file’s use, and inspect what the encoder actually produces.">
+  <meta name="color-scheme" content="light dark">
+  <title>Batch conversion and size control | Rendset</title>
+  <link rel="canonical" href="https://hungchihsueh.github.io/rendset-site/docs/quick-convert/">
+  <link rel="alternate" hreflang="en" href="https://hungchihsueh.github.io/rendset-site/docs/quick-convert/">
+  <link rel="alternate" hreflang="zh-TW" href="https://hungchihsueh.github.io/rendset-site/zh-TW/docs/quick-convert/">
+  <link rel="alternate" hreflang="x-default" href="https://hungchihsueh.github.io/rendset-site/docs/quick-convert/">
+  <meta property="og:title" content="Batch conversion and size control | Rendset">
+  <meta property="og:description" content="Choose one output format, set constraints that match the file’s use, and inspect what the encoder actually produces.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hungchihsueh.github.io/rendset-site/docs/quick-convert/">
+  <meta property="og:image" content="https://hungchihsueh.github.io/rendset-site/assets/web-handoff.webp">
+  <link rel="icon" type="image/svg+xml" href="/rendset-site/icon.svg">
+  <link rel="stylesheet" href="/rendset-site/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap mast-inner">
+  <a class="brand" href="/rendset-site/"><span class="brand-mark" aria-hidden="true"></span>Rendset</a>
+  <nav aria-label="Main navigation"><a href="/rendset-site/features/">Features</a><a href="/rendset-site/docs/" aria-current="page">Docs</a><a href="/rendset-site/beta/">Release status</a></nav>
+  <div class="switch"><a href="/rendset-site/zh-TW/docs/quick-convert/" lang="zh-TW" hreflang="zh-TW">繁體中文</a></div>
+</div></header>
+<main id="main" tabindex="-1"><header class="page-intro wrap"><p class="crumb"><a href="/rendset-site/docs/">Docs</a></p><h1>Batch conversion and size control</h1>
+<p class="lead">Choose one output format, set constraints that match the file’s use, and inspect what the encoder actually produces.</p></header>
+<div class="wrap article-layout with-toc"><nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#resize">Resize and aspect ratio</a></li><li><a href="#quality">Quality and file targets</a></li><li><a href="#alpha">Transparency, fill and metadata</a></li><li><a href="#compare">Compare and verify</a></li></ul></nav><div class="article"><section id="resize"><h2>Resize and aspect ratio</h2><p>Original size is the default. Choose Width, Fit within dimensions, Percentage, or Longest edge to resize while preserving aspect ratio. A 50% scale takes 640 × 480 down to 320 × 240. Enlargement is off by default. Enable it only when the delivery calls for larger pixel dimensions; it does not recover detail.</p></section><section id="quality"><h2>Quality and file targets</h2><p>Lossy output offers Balanced, Maximum quality, and Smallest file. Optional per-file targets in KiB try lower quality at the same dimensions; some images exceed the target even then. The app reports the actual bytes and a warning. PNG and lossless WebP preserve the processed pixels and do not offer file-size targets. Enabling lossless WebP clears the target.</p><figure class="capture"><img src="/rendset-site/assets/lossless.webp" width="1250" height="906" alt="WebP selected with lossless mode enabled" loading="lazy"><figcaption>When lossless WebP is enabled, the size target is hidden.</figcaption></figure></section><section id="alpha"><h2>Transparency, fill and metadata</h2><p>PNG and WebP can keep alpha. For JPEG or AVIF in Quick Convert, choose white or black fill when you intend to flatten a transparent source. Otherwise preflight blocks export. Rendset normalizes to sRGB and strips source EXIF and GPS. Keep originals if you need those fields or the source color profile.</p></section><section id="compare"><h2>Compare and verify</h2><p>Use Compare quality for the selected source. Compare encoded and source pixels visually, then read original and output bytes and the amount saved. When size is strict, reduce dimensions or choose a different format and compare again. <a href="/rendset-site/docs/examples/">Verified examples</a></p></section></div></div></main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/rendset-site/">Rendset</a>
+<nav aria-label="Site information"><a href="/rendset-site/privacy/">Privacy</a><a href="/rendset-site/security/">Safety</a><a href="/rendset-site/open-source/">Third-party notices</a><a href="/rendset-site/changelog/">Changes and roadmap</a><a href="/rendset-site/support/">Support</a></nav></div></footer>
+</body>
+</html>
